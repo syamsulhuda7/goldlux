@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "wishlists": "Favorites",
+    "about": "About Us",
+    "gallery": "Gallery",
+    "careers": "Careers",
+    "partners": "Partners",
+    "contact": "Contact"
+  },
+
+  "footer": {
+    "desc": "Elegance crafted through generations. Premium gold & jewelry collections.",
+    "navigation": "Navigation",
+    "company": "Company",
+    "contact": "Contact",
+    "phone": "Phone"
+  },
+
+  "home": {
+    "heroTitle": "Timeless Elegance. Crafted for Royalty.",
+    "heroSubtitle": "Discover premium gold jewelry crafted with precision, heritage, and luxury. Designed to elevate your elegance.",
+    "shopNow": "Shop Now",
+    "exploreCollection": "Explore Collection",
+
+    "whyChooseUs": "Why Choose GoldLux?",
+    "why1Title": "Authentic 24K Gold",
+    "why1Desc": "All jewelry pieces are crafted using certified 24K pure gold with lifetime authenticity guarantee.",
+    "why2Title": "Master Artisans",
+    "why2Desc": "Every detail is crafted by experienced artisans with decades of expertise.",
+    "why3Title": "Luxury Packaging",
+    "why3Desc": "Receive your jewelry in exclusive handcrafted boxes designed for prestige.",
+
+    "featuredProducts": "Featured Collections",
+    "featuredDesc": "Our best-selling premium designs curated specially for elegant personalities.",
+    "productName": "Premium Gold Set",
+    "productShortDesc": "A beautifully crafted piece designed for prestige and timeless style.",
+
+    "statsYears": "Years of Craftsmanship",
+    "statsCustomers": "Satisfied Customers",
+    "statsDesigns": "Exclusive Designs",
+    "statsBranches": "Branches Worldwide",
+
+    "testimonialTitle": "What Our Customers Say",
+    "testimonialText": "Absolutely stunning craftsmanship. The details are extraordinary and the packaging is luxurious.",
+    "testimonialName": "Customer",
+
+    "ctaTitle": "Elevate Your Elegance Today",
+    "ctaSubtitle": "Be part of thousands who trust GoldLux for exclusive handcrafted gold jewelry.",
+    "ctaButton": "Discover Our Collections"
+  },
+
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Finest gold jewelry collection",
+    "searchPlaceholder": "Search product name or description...",
+    "results": "results",
+    "reset": "Reset",
+    "specifications": "Specifications",
+    "contactSales": "Contact Sales",
+    "downloadBrochure": "Download Brochure"
+  }
+}

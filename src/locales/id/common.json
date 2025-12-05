@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "products": "Produk",
+    "wishlists": "Favorit",
+    "about": "Tentang Kami",
+    "gallery": "Galeri",
+    "careers": "Karier",
+    "partners": "Mitra",
+    "contact": "Kontak"
+  },
+
+  "footer": {
+    "desc": "Elegansi yang diwariskan dari generasi ke generasi. Koleksi emas dan perhiasan premium.",
+    "navigation": "Navigasi",
+    "company": "Perusahaan",
+    "contact": "Kontak",
+    "phone": "Telepon"
+  },
+
+  "home": {
+    "heroTitle": "Keanggunan Abadi. Diciptakan untuk Kemewahan.",
+    "heroSubtitle": "Temukan perhiasan emas premium yang dibuat dengan ketelitian, warisan, dan sentuhan mewah. Dirancang untuk meningkatkan keanggunan Anda.",
+    "shopNow": "Belanja Sekarang",
+    "exploreCollection": "Lihat Koleksi",
+
+    "whyChooseUs": "Mengapa Memilih GoldLux?",
+    "why1Title": "Emas Asli 24K",
+    "why1Desc": "Setiap perhiasan dibuat dari emas murni 24K bersertifikat dengan jaminan keaslian seumur hidup.",
+    "why2Title": "Pengrajin Ahli",
+    "why2Desc": "Setiap detail dikerjakan oleh pengrajin berpengalaman dengan keahlian puluhan tahun.",
+    "why3Title": "Kemasan Mewah",
+    "why3Desc": "Perhiasan dikemas dalam kotak eksklusif yang dibuat khusus untuk kesan mewah.",
+
+    "featuredProducts": "Koleksi Unggulan",
+    "featuredDesc": "Desain premium terlaris kami, dipilih khusus untuk pribadi yang elegan.",
+    "productName": "Set Emas Premium",
+    "productShortDesc": "Perhiasan indah yang dibuat untuk menunjukkan prestise dan gaya abadi.",
+
+    "statsYears": "Tahun Keahlian",
+    "statsCustomers": "Pelanggan Puas",
+    "statsDesigns": "Desain Eksklusif",
+    "statsBranches": "Cabang di Dunia",
+
+    "testimonialTitle": "Apa Kata Pelanggan Kami",
+    "testimonialText": "Kerajinan yang luar biasa. Setiap detail sangat indah dan kemasannya sangat mewah.",
+    "testimonialName": "Pelanggan",
+
+    "ctaTitle": "Tingkatkan Keanggunan Anda Hari Ini",
+    "ctaSubtitle": "Bergabunglah dengan ribuan orang yang mempercayai GoldLux untuk perhiasan emas eksklusif.",
+    "ctaButton": "Lihat Koleksi Kami"
+  },
+  "products": {
+    "title": "Produk Kami",
+    "subtitle": "Koleksi perhiasan emas terbaik",
+    "searchPlaceholder": "Cari nama produk atau deskripsi...",
+    "results": "hasil",
+    "reset": "Reset",
+    "specifications": "Spesifikasi",
+    "contactSales": "Hubungi Sales",
+    "downloadBrochure": "Unduh Brosur"
+  }
+
+}
