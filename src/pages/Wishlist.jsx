@@ -3,14 +3,51 @@ import PRODUCTS from "../lib/data/products";
 import ProductCard from "../components/products/ProductCard";
 import ProductModal from "../components/products/ProductModal";
 import useLocalStorage from "../hooks/useLocalStorage";
+import CompareBar from "../components/products/CompareBar";
+import CompareModal from "../components/products/CompareModal";
+import Lightbox from "../components/ui/Lightbox";
 
 export default function WishlistPage() {
   const [wishlist, setWishlist] = useLocalStorage("wishlist", []);
+  const [compareList, setCompareList] = useLocalStorage("compareList", []);
+  const [openProduct, setOpenProduct] = useState(null);
+  const [compareOpen, setCompareOpen] = useState(false);
+  const [lightboxSrc, setLightboxSrc] = useState(null);
   const [open, setOpen] = useState(null);
+  const [compareIds, setCompareIds] = useLocalStorage("compare", []);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+
+  const [lightboxIndex, setLightboxIndex] = useState(null);
 
   const items = useMemo(
     () => PRODUCTS.filter((p) => wishlist.includes(p.id)),
     [wishlist]
+  );
+
+  const toggleWishlist = (id) => {
+    if (wishlist.includes(id)) {
+      setWishlist(wishlist.filter((itemId) => itemId !== id));
+    } else {
+      setWishlist([...wishlist, id]);
+    }
+  };
+
+  const onCompareToggle = (product) => {
+    setCompareIds((prev) => {
+      if (prev.includes(product.id))
+        return prev.filter((id) => id !== product.id);
+      if (prev.length >= 3) {
+        alert("Max 3 items to compare");
+        return prev;
+      }
+      return [...prev, product.id];
+    });
+  };
+
+  // derive compare items
+  const compareItems = useMemo(
+    () => PRODUCTS.filter((p) => compareIds.includes(p.id)),
+    [compareIds]
   );
 
   const remove = (id) => {
@@ -32,18 +69,23 @@ export default function WishlistPage() {
           </div>
         ) : (
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
-            {items.map((p) => (
+            {items.map((p, index) => (
               <div key={p.id} className="group">
-                {/* PRODUCT CARD */}
                 <ProductCard
+                  key={p.id}
                   product={p}
-                  onOpen={(pr) => setOpen(pr)}
-                  onCompareToggle={() => {}}
-                  onLightbox={() => {}}
+                  wishlist={wishlist}
+                  toggleWishlist={toggleWishlist}
+                  onOpen={(product) => setOpenProduct(product)}
+                  onLightbox={(src) => {
+                    setLightboxSrc(src);
+                    setLightboxOpen(true);
+                  }}
+                  onCompareToggle={onCompareToggle}
                 />
 
                 {/* REMOVE BUTTON */}
-                <div className="mt-3 flex">
+                {/* <div className="mt-3 flex">
                   <button
                     onClick={() => remove(p.id)}
                     className="
@@ -60,7 +102,7 @@ export default function WishlistPage() {
                   >
                     Hapus dari Favorit
                   </button>
-                </div>
+                </div> */}
               </div>
             ))}
           </div>
@@ -68,9 +110,27 @@ export default function WishlistPage() {
       </div>
 
       <ProductModal
-        product={open}
-        open={!!open}
-        onClose={() => setOpen(null)}
+        product={openProduct}
+        open={!!openProduct}
+        onClose={() => setOpenProduct(null)}
+      />
+
+      <CompareBar
+        items={compareItems}
+        onRemove={(id) => setCompareIds((prev) => prev.filter((x) => x !== id))}
+        onCompare={() => setCompareOpen(true)}
+      />
+
+      <CompareModal
+        items={compareItems}
+        open={compareOpen}
+        onClose={() => setCompareOpen(false)}
+      />
+
+      <Lightbox
+        src={lightboxSrc}
+        open={lightboxOpen}
+        onClose={() => setLightboxOpen(false)}
       />
     </div>
   );

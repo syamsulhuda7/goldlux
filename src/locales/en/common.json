@@ -60,5 +60,163 @@
     "specifications": "Specifications",
     "contactSales": "Contact Sales",
     "downloadBrochure": "Download Brochure"
+  },
+  "partners": {
+    "title": "Our Partners",
+    "subtitle": "Trusted partners across Indonesia",
+    "mapDescription": "Our partners are strategically spread across Indonesia to support distribution and customer services.",
+    "whyTitle": "Why Partner With Us?",
+    "why": {
+      "quality": {
+        "title": "Premium Quality",
+        "desc": "We maintain strict quality standards to ensure every partner receives the best products."
+      },
+      "support": {
+        "title": "Dedicated Support",
+        "desc": "Our team provides professional assistance for distribution, training, and customer service."
+      },
+      "coverage": {
+        "title": "Nationwide Coverage",
+        "desc": "With partners across major cities, we ensure fast distribution and reliable supply."
+      }
+    },
+    "coverageTitle": "Nationwide Coverage",
+    "coverageDesc": "Our partner network spans multiple regions, enabling strong product presence and optimized logistics."
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Our story, journey, and craftsmanship in creating premium works.",
+    "our_story": "Our Story",
+    "our_story_sub": "How everything began",
+    "story_long": "Since the beginning, our company has been committed to delivering premium works with exceptional attention to detail. Our philosophy is simple: every product must carry value, beauty, and precision without compromise. With years of experience, we continue to enhance our techniques, innovation, and aesthetics to create pieces that hold long-term value for our customers.",
+    
+    "history": "Our History",
+    "history_sub": "A timeline that shaped who we are",
+    "timeline": {
+      "2017": "The company was founded focusing on handmade craftsmanship.",
+      "2019": "Started expanding and collaborating with national partners.",
+      "2021": "Introduced new technology to improve production quality.",
+      "2024": "Became a premium brand serving international clients."
+    },
+
+    "facts_title": "Interesting Facts",
+    "facts_sub": "Some achievements we are proud of",
+    "facts": {
+      "01": "More than 5,000 premium products shipped across Indonesia.",
+      "02": "Over 20 official partners across multiple provinces.",
+      "03": "Every product goes through 7 stages of strict quality-check.",
+      "04": "Utilizing high-quality and eco-friendly materials."
+    },
+
+    "contribution_title": "Our Contributions",
+    "contribution_sub": "Creating positive impact for the industry and society",
+    "contribution": {
+      "1": {
+        "title": "Local Development",
+        "desc": "We prioritize local materials and workers to support regional economic growth."
+      },
+      "2": {
+        "title": "Design Innovation",
+        "desc": "We continuously develop premium designs that follow global trends while preserving local identity."
+      },
+      "3": {
+        "title": "Education & Training",
+        "desc": "Providing free training programs for youth interested in design and craftsmanship."
+      }
+    },
+    "team_title": "Meet Our Team",
+    "team_sub": "Craftsmen, designers, and innovators behind our excellence",
+
+    "team": {
+      "1": { "name": "Alicia Hartono", "role": "Master Goldsmith" },
+      "2": { "name": "Randy Kusuma", "role": "Art Director" },
+      "3": { "name": "Michelle Arista", "role": "Luxury Designer" },
+      "4": { "name": "Hiro Tanaka", "role": "Workshop Lead" }
+    },
+
+    "office_title": "Inside Our Atelier",
+    "office_sub": "A glimpse into where luxury creations come to life"
+  },
+   "careers": {
+    "title": "Careers",
+    "subtitle": "Join our luxury craftsmanship team",
+
+    "why_title": "Why Join Us?",
+    "why_sub": "A premium environment for top talent",
+    "why": {
+      "1": {
+        "title": "Creative Environment",
+        "desc": "We provide space for limitless creativity while maintaining the highest quality standards."
+      },
+      "2": {
+        "title": "Career Growth",
+        "desc": "Each team member gains access to training, mentoring, and development opportunities."
+      },
+      "3": {
+        "title": "Real Impact",
+        "desc": "Your contribution directly shapes premium products used by customers."
+      }
+    },
+
+    "positions_title": "Open Positions",
+    "positions_sub": "Join according to your expertise",
+    "positions": {
+      "designer": {
+        "title": "Product Designer",
+        "desc": "Create aesthetic and functional designs for our premium collections.",
+        "tags": ["Full-time", "On-site", "Creative Team"]
+      },
+      "artisan": {
+        "title": "Artisan / Craftsman",
+        "desc": "Craft intricate product details using both traditional and modern methods.",
+        "tags": ["Full-time", "Workshop", "Craftsmanship"]
+      },
+      "marketing": {
+        "title": "Digital Marketing",
+        "desc": "Develop strategies and content to strengthen brand awareness.",
+        "tags": ["Full-time", "Remote Friendly", "Marketing"]
+      },
+      "logistics": {
+        "title": "Logistics Team",
+        "desc": "Manage secure and efficient delivery of premium products.",
+        "tags": ["Full-time", "Distribution", "Operations"]
+      }
+    },
+
+    "apply_button": "Apply Now",
+
+    "culture_title": "Work Culture",
+    "culture_sub": "We value quality, creativity, and integrity",
+    "culture_text": "Our company is built by people who believe that quality is a universal language. We encourage collaboration, fresh ideas, and a work process that respects detail. Each individual plays a crucial role in crafting premium products recognized worldwide.",
+
+    "join_title": "Ready to Build Your Career With Us?",
+    "join_sub": "We are always looking for talented individuals who want to contribute to the luxury craftsmanship industry.",
+    "join_button": "Send Application"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are always ready to assist you. Feel free to reach out at any time.",
+
+    "info_title": "Contact Information",
+    "info_sub": "Reach us through any platform you prefer.",
+    
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+
+    "form_title": "Send us a message",
+    "form_sub": "Fill out the form below and our team will get back to you shortly.",
+
+    "map_title": "Our Location",
+    "map_sub": "Visit our office or reach us online.",
+
+    "faq_title": "Frequently Asked Questions",
+    "faq": {
+      "q1": { "q": "How long does it take to receive a response?", "a": "Our team typically replies within 24 hours." },
+      "q2": { "q": "Do you offer custom craftsmanship?", "a": "Yes, we provide personalized luxury crafting services." },
+      "q3": { "q": "Where is your office located?", "a": "We are based in South Jakarta, Indonesia." }
+    },
+
+    "follow": "Follow us on social media"
   }
 }

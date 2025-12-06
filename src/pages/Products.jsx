@@ -88,7 +88,6 @@ export default function ProductsPage() {
   return (
     <div className="pt-40 pb-24">
       <SectionTitle
-        className="text-soft"
         title={t("products.title") || "Our Products"}
         subtitle={t("products.subtitle") || "Finest gold jewelry collection"}
       />

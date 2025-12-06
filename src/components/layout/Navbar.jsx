@@ -1,11 +1,16 @@
-import { useState } from "react";
-import { Link, NavLink } from "react-router";
+import { useEffect, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router";
 import { useTranslation } from "react-i18next";
 import { Sun, Moon } from "lucide-react";
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, [pathname]);
 
   const toggleTheme = () => {
     const html = document.documentElement;
@@ -32,7 +37,7 @@ export default function Navbar() {
           <NavItem to="/" label={t("nav.home")} />
           <NavItem to="/products" label={t("nav.products")} />
           <NavItem to="/wishlist" label={t("nav.wishlists")} />
-          <NavItem to="/gallery" label={t("nav.gallery")} />
+          {/* <NavItem to="/gallery" label={t("nav.gallery")} /> */}
           <NavItem to="/partners" label={t("nav.partners")} />
           <NavItem to="/about" label={t("nav.about")} />
           <NavItem to="/careers" label={t("nav.careers")} />
@@ -68,17 +73,23 @@ export default function Navbar() {
 
       {/* MOBILE MENU */}
       {open && (
-        <div className="md:hidden bg-[var(--bg-secondary)] border-b border-gold-light px-6 py-4 space-y-4 shadow-lg">
+        <div
+          onClick={() => setOpen(false)}
+          className="md:hidden bg-[var(--bg-secondary)] border-b border-gold-light px-6 py-4 space-y-4 shadow-lg"
+        >
           <MobileItem to="/" label={t("nav.home")} />
           <MobileItem to="/products" label={t("nav.products")} />
           <MobileItem to="/wishlist" label={t("nav.wishlists")} />
-          <MobileItem to="/gallery" label={t("nav.gallery")} />
+          {/* <MobileItem to="/gallery" label={t("nav.gallery")} /> */}
           <MobileItem to="/partners" label={t("nav.partners")} />
           <MobileItem to="/about" label={t("nav.about")} />
           <MobileItem to="/careers" label={t("nav.careers")} />
           <MobileItem to="/contact" label={t("nav.contact")} />
 
-          <div className="flex items-center gap-4 pt-4">
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="flex items-center gap-4 pt-4"
+          >
             <select
               className="lang-select text-sm"
               onChange={(e) => i18n.changeLanguage(e.target.value)}
@@ -88,7 +99,10 @@ export default function Navbar() {
             </select>
 
             <button
-              onClick={toggleTheme}
+              onClick={(e) => {
+                toggleTheme();
+                e.stopPropagation();
+              }}
               className="p-2 rounded hover:bg-black/10 dark:hover:bg-white/10 transition"
             >
               <Sun className="w-5 h-5 dark:hidden text-gold" />

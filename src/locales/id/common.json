@@ -59,6 +59,163 @@
     "specifications": "Spesifikasi",
     "contactSales": "Hubungi Sales",
     "downloadBrochure": "Unduh Brosur"
-  }
+  },
+"partners": {
+    "title": "Mitra Kami",
+    "subtitle": "Mitra terpercaya di seluruh Indonesia",
+    "mapDescription": "Para mitra kami tersebar secara strategis di berbagai wilayah untuk mendukung distribusi dan layanan pelanggan.",
+    "whyTitle": "Mengapa Bermitra dengan Kami?",
+    "why": {
+      "quality": {
+        "title": "Kualitas Premium",
+        "desc": "Kami menjaga standar kualitas tinggi untuk memastikan setiap mitra menerima produk terbaik."
+      },
+      "support": {
+        "title": "Dukungan Profesional",
+        "desc": "Tim kami memberikan bantuan profesional dalam distribusi, pelatihan, dan layanan pelanggan."
+      },
+      "coverage": {
+        "title": "Jangkauan Nasional",
+        "desc": "Dengan jaringan mitra di berbagai kota besar, distribusi menjadi lebih cepat dan pasokan lebih stabil."
+      }
+    },
+    "coverageTitle": "Jangkauan Nasional",
+    "coverageDesc": "Jaringan mitra kami mencakup banyak wilayah sehingga memungkinkan penyebaran produk yang kuat serta logistik yang optimal."
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "subtitle": "Cerita, perjalanan, dan keahlian kami dalam menciptakan karya terbaik.",
+    "our_story": "Kisah Perusahaan",
+    "our_story_sub": "Bagaimana semuanya dimulai",
+    "story_long": "Sejak awal berdiri, perusahaan kami berkomitmen menghadirkan karya premium dengan detail yang terjaga. Filosofi kami sederhana: setiap produk harus membawa nilai, keindahan, dan ketelitian tanpa kompromi. Berbekal pengalaman bertahun-tahun, kami terus mengembangkan teknik, inovasi, dan estetika untuk menciptakan produk yang semakin bernilai bagi pelanggan.",
+    
+    "history": "Sejarah Kami",
+    "history_sub": "Perjalanan waktu yang membentuk kami",
+    "timeline": {
+      "2017": "Perusahaan resmi berdiri dengan fokus pada craftsmanship manual.",
+      "2019": "Mulai ekspansi dan bekerja sama dengan berbagai mitra nasional.",
+      "2021": "Memperkenalkan teknologi baru untuk meningkatkan kualitas produksi.",
+      "2024": "Menjadi brand premium dengan klien internasional."
+    },
 
+    "facts_title": "Fakta Menarik",
+    "facts_sub": "Beberapa pencapaian yang membuat kami bangga",
+    "facts": {
+      "01": "Lebih dari 5.000 produk premium telah dikirim ke seluruh Indonesia.",
+      "02": "Memiliki 20+ mitra resmi di berbagai provinsi.",
+      "03": "Semua produk melalui 7 tahap quality-check ketat.",
+      "04": "Memanfaatkan material berkualitas tinggi dan ramah lingkungan."
+    },
+
+    "contribution_title": "Kontribusi Kami",
+    "contribution_sub": "Memberikan dampak positif bagi industri dan masyarakat",
+    "contribution": {
+      "1": {
+        "title": "Pengembangan Lokal",
+        "desc": "Kami memprioritaskan bahan baku dan tenaga kerja lokal untuk mendukung ekonomi daerah."
+      },
+      "2": {
+        "title": "Inovasi Desain",
+        "desc": "Kami terus mengembangkan desain premium yang mengikuti tren global tanpa meninggalkan ciri khas lokal."
+      },
+      "3": {
+        "title": "Pendidikan & Pelatihan",
+        "desc": "Menawarkan pelatihan gratis untuk generasi muda yang ingin belajar desain dan kerajinan."
+      }
+    },
+    "team_title": "Tim Kami",
+    "team_sub": "Perajin, desainer, dan inovator di balik karya terbaik kami",
+
+    "team": {
+      "1": { "name": "Alicia Hartono", "role": "Perajin Emas Utama" },
+      "2": { "name": "Randy Kusuma", "role": "Direktur Artistik" },
+      "3": { "name": "Michelle Arista", "role": "Desainer Kemewahan" },
+      "4": { "name": "Hiro Tanaka", "role": "Kepala Workshop" }
+    },
+
+    "office_title": "Di Balik Atelier Kami",
+    "office_sub": "Sekilas tentang tempat di mana karya mewah tercipta"
+  },
+  "careers": {
+    "title": "Karier",
+    "subtitle": "Bergabunglah dengan tim pembuat karya mewah kami",
+
+    "why_title": "Kenapa Bergabung Dengan Kami?",
+    "why_sub": "Lingkungan kerja premium untuk talenta terbaik",
+    "why": {
+      "1": {
+        "title": "Lingkungan Kreatif",
+        "desc": "Kami memberi ruang untuk berkreasi tanpa batas sambil mempertahankan standar kualitas tertinggi."
+      },
+      "2": {
+        "title": "Pertumbuhan Karier",
+        "desc": "Setiap anggota tim memiliki akses pada pelatihan, mentoring, dan peluang berkembang."
+      },
+      "3": {
+        "title": "Dampak Nyata",
+        "desc": "Kontribusi Anda akan terlihat langsung pada produk premium yang digunakan pelanggan."
+      }
+    },
+
+    "positions_title": "Posisi Tersedia",
+    "positions_sub": "Bergabunglah sesuai dengan keahlianmu",
+    "positions": {
+      "designer": {
+        "title": "Desainer Produk",
+        "desc": "Menciptakan desain estetis dan fungsional untuk koleksi premium kami.",
+        "tags": ["Full-time", "On-site", "Creative Team"]
+      },
+      "artisan": {
+        "title": "Artisan / Pengrajin",
+        "desc": "Mengerjakan detail produk dengan ketelitian tinggi menggunakan teknik tradisional dan modern.",
+        "tags": ["Full-time", "Workshop", "Craftsmanship"]
+      },
+      "marketing": {
+        "title": "Digital Marketing",
+        "desc": "Mengembangkan strategi dan konten untuk meningkatkan brand awareness.",
+        "tags": ["Full-time", "Remote Friendly", "Marketing"]
+      },
+      "logistics": {
+        "title": "Tim Logistik",
+        "desc": "Mengatur pengiriman produk premium secara aman dan efisien.",
+        "tags": ["Full-time", "Distribution", "Operations"]
+      }
+    },
+
+    "apply_button": "Lamar Sekarang",
+
+    "culture_title": "Budaya Kerja",
+    "culture_sub": "Kami menghargai kualitas, kreativitas, dan integritas",
+    "culture_text": "Perusahaan kami dibangun oleh orang-orang yang percaya bahwa kualitas adalah bahasa universal. Kami mendorong kolaborasi, ide-ide baru, dan proses kerja yang menghargai detail. Setiap individu berperan penting dalam menciptakan produk premium yang dikenal hingga mancanegara.",
+
+    "join_title": "Siap Membangun Karier Bersama Kami?",
+    "join_sub": "Kami selalu mencari talenta berbakat yang ingin berkontribusi pada industri produk mewah.",
+    "join_button": "Kirim Lamaran"
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "subtitle": "Kami selalu siap membantu Anda. Jangan ragu menghubungi kapan saja.",
+
+    "info_title": "Informasi Kontak",
+    "info_sub": "Hubungi kami melalui platform apa pun yang Anda sukai.",
+    
+    "phone": "Telepon",
+    "email": "Email",
+    "location": "Lokasi",
+
+    "form_title": "Kirim pesan kepada kami",
+    "form_sub": "Isi formulir di bawah ini dan tim kami akan segera menghubungi Anda.",
+
+    "map_title": "Lokasi Kami",
+    "map_sub": "Kunjungi kantor kami atau hubungi secara online.",
+
+    "faq_title": "Pertanyaan yang Sering Diajukan",
+    "faq": {
+      "q1": { "q": "Berapa lama waktu untuk mendapatkan balasan?", "a": "Kami biasanya membalas dalam waktu 24 jam." },
+      "q2": { "q": "Apakah tersedia layanan kerajinan custom?", "a": "Ya, kami menyediakan layanan kerajinan mewah yang dapat dipersonalisasi." },
+      "q3": { "q": "Di mana lokasi kantor Anda?", "a": "Kami berada di Jakarta Selatan, Indonesia." }
+    },
+
+    "follow": "Ikuti kami di media sosial"
+  }
 }
