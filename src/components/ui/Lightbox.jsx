@@ -1,9 +1,12 @@
 import React, { useState, useRef } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import ARViewer from "./ARViewer";
 
-export default function Lightbox({ src, open, onClose }) {
+export default function Lightbox({ open, onClose, product }) {
   const [zoom, setZoom] = useState(false);
   const imgRef = useRef();
+
+  console.log(product);
 
   if (!open) return null;
   return (
@@ -22,8 +25,8 @@ export default function Lightbox({ src, open, onClose }) {
           exit={{ scale: 0.98 }}
           className="relative max-w-4xl w-full"
         >
-          <div className="bg-[var(--bg-secondary)] rounded-xl overflow-hidden shadow-xl">
-            <div className="p-3 flex justify-between items-center border-b border-gold/10">
+          <div className="bg-(--bg-secondary) rounded-xl overflow-hidden shadow-xl">
+            {/* <div className="p-3 flex justify-between items-center border-b border-gold/10">
               <div className="text-soft text-sm">Image Preview</div>
               <div className="flex items-center gap-2">
                 <button
@@ -32,13 +35,27 @@ export default function Lightbox({ src, open, onClose }) {
                 >
                   {zoom ? "Disable Zoom" : "Enable Zoom"}
                 </button>
-                <button onClick={onClose} className="text-soft">
-                  ✕
-                </button>
-              </div>
-            </div>
+                </div>
+                </div> */}
 
-            <div className="p-4">
+            {/* AR VIEWER */}
+            {product?.ar && (
+              <div className="relative p-6">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-gold text-xl mb-6 font-primary font-semibold">
+                    AR Preview
+                  </h3>
+                  <button
+                    onClick={onClose}
+                    className="absolute top-3 right-5 text-soft cursor-pointer hover:scale-[1.05] transition-all duration-150"
+                  >
+                    ✕
+                  </button>
+                </div>
+                <ARViewer src={product.ar} />
+              </div>
+            )}
+            {/* <div className="p-4">
               <div className="w-full h-[60vh] bg-black flex items-center justify-center overflow-hidden">
                 <img
                   ref={imgRef}
@@ -57,7 +74,7 @@ export default function Lightbox({ src, open, onClose }) {
                   }}
                 />
               </div>
-            </div>
+            </div> */}
           </div>
         </motion.div>
       </motion.div>

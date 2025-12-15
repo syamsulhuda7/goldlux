@@ -1,4 +1,4 @@
-import SectionTitle from "../components/ui/SectionTitle";
+import { motion } from "framer-motion";
 import CustomMap from "../components/map/MapContainer";
 import { Building2, MapPin } from "lucide-react";
 import { useTranslation } from "react-i18next";
@@ -41,12 +41,36 @@ export default function Partners() {
   ];
 
   return (
-    <div className="pt-40 pb-32 bg-[--bg-main] min-h-screen">
+    <div className="pt-24 pb-32 bg-[--bg-main] min-h-screen">
+      {/* HERO SECTION */}
+      <div className="relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('/images/about-bg.jpg')] bg-cover bg-center opacity-20"></div>
+
+        <div className="relative max-w-6xl mx-auto px-6 py-28 text-center">
+          <motion.h1
+            initial={{ y: 30, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.6 }}
+            className="text-5xl font-primary text-gold drop-shadow-lg"
+          >
+            {t("partners.title")}
+          </motion.h1>
+
+          <motion.p
+            initial={{ y: 20, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.2, duration: 0.6 }}
+            className="mt-5 text-lg max-w-3xl mx-auto text-soft/80 font-secondary"
+          >
+            {t("partners.subtitle")}
+          </motion.p>
+        </div>
+      </div>
       {/* TITLE */}
-      <SectionTitle
+      {/* <SectionTitle
         title={t("partners.title")}
         subtitle={t("partners.subtitle")}
-      />
+      /> */}
 
       {/* GOLD DIVIDER */}
       <div className="w-32 h-1 mx-auto mt-4 mb-12 bg-gradient-to-r from-[--accent-gold-light] via-[--accent-gold] to-[--accent-gold-dark] rounded-full shadow-gold" />

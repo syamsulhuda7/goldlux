@@ -128,7 +128,7 @@ export default function WishlistPage() {
       />
 
       <Lightbox
-        src={lightboxSrc}
+        product={lightboxSrc}
         open={lightboxOpen}
         onClose={() => setLightboxOpen(false)}
       />

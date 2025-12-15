@@ -6,38 +6,52 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
+import team1 from "../assets/images/teams/team_1.webp";
+import team2 from "../assets/images/teams/team_2.webp";
+import team3 from "../assets/images/teams/team_3.webp";
+import team4 from "../assets/images/teams/team_4.webp";
+import office_1 from "../assets/images/office/office_1.webp";
+import office_2 from "../assets/images/office/office_2.webp";
+import office_3 from "../assets/images/office/office_3.webp";
+import office_4 from "../assets/images/office/office_4.webp";
+import office_5 from "../assets/images/office/office_5.webp";
+import office_6 from "../assets/images/office/office_6.webp";
+import office_7 from "../assets/images/office/office_7.webp";
 
 export default function About() {
   const { t } = useTranslation();
 
   const teamMembers = [
     {
-      img: "/team/team1.jpg",
+      img: team4,
       name: t("about.team.1.name"),
       role: t("about.team.1.role"),
     },
     {
-      img: "/team/team2.jpg",
+      img: team2,
       name: t("about.team.2.name"),
       role: t("about.team.2.role"),
     },
     {
-      img: "/team/team3.jpg",
+      img: team3,
       name: t("about.team.3.name"),
       role: t("about.team.3.role"),
     },
     {
-      img: "/team/team4.jpg",
+      img: team1,
       name: t("about.team.4.name"),
       role: t("about.team.4.role"),
     },
   ];
 
   const officePhotos = [
-    "/office/office1.jpg",
-    "/office/office2.jpg",
-    "/office/office3.jpg",
-    "/office/office4.jpg",
+    office_1,
+    office_2,
+    office_3,
+    office_4,
+    office_5,
+    office_6,
+    office_7,
   ];
 
   return (
@@ -69,10 +83,17 @@ export default function About() {
 
       {/* COMPANY STORY */}
       <div className="max-w-6xl mx-auto px-6 py-20">
-        <SectionTitle
-          title={t("about.our_story")}
-          subtitle={t("about.our_story_sub")}
-        />
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          className="relative max-w-6xl mx-auto px-6 py-0 text-center"
+        >
+          <SectionTitle
+            title={t("about.our_story")}
+            subtitle={t("about.our_story_sub")}
+          />
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 40 }}

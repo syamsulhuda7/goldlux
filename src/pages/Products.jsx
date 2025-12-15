@@ -191,7 +191,7 @@ export default function ProductsPage() {
       />
 
       <Lightbox
-        src={lightboxSrc}
+        product={lightboxSrc}
         open={lightboxOpen}
         onClose={() => setLightboxOpen(false)}
       />

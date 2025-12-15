@@ -112,16 +112,6 @@ export default function ProductModal({ product, open, onClose }) {
                 </div>
               </div>
             </div>
-
-            {/* AR VIEWER */}
-            {product.ar && (
-              <div className="p-6 border-t border-gold/20">
-                <h3 className="text-gold text-xl mb-2 font-primary">
-                  AR Preview
-                </h3>
-                <ARViewer src={product.ar} />
-              </div>
-            )}
           </motion.div>
         </motion.div>
       )}

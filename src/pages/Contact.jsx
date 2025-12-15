@@ -63,10 +63,17 @@ export default function Contact() {
 
       {/* ============================== CONTACT INFO =============================== */}
       <div className="max-w-6xl mx-auto px-6 py-16">
-        <SectionTitle
-          title={t("contact.info_title")}
-          subtitle={t("contact.info_sub")}
-        />
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          className="relative max-w-6xl mx-auto px-6 py-0 text-center"
+        >
+          <SectionTitle
+            title={t("contact.info_title")}
+            subtitle={t("contact.info_sub")}
+          />
+        </motion.div>
 
         <div className="grid md:grid-cols-3 gap-10 mt-10">
           {/* PHONE */}

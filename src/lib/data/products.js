@@ -1,14 +1,39 @@
 // src/lib/data/products.js
+import img1 from "../../assets/images/1.webp";
+import img2 from "../../assets/images/2.webp";
+import img3 from "../../assets/images/3.webp";
+import img4 from "../../assets/images/4.webp";
+import img5 from "../../assets/images/5.webp";
+import img6 from "../../assets/images/6.webp";
+import img7 from "../../assets/images/7.webp";
+import img8 from "../../assets/images/8.webp";
+import img9 from "../../assets/images/9.webp";
+import img10 from "../../assets/images/10.webp";
+import img11 from "../../assets/images/11.webp";
+import img12 from "../../assets/images/12.webp";
+import img13 from "../../assets/images/13.webp";
+import img14 from "../../assets/images/14.webp";
+import img15 from "../../assets/images/15.webp";
+import img16 from "../../assets/images/16.webp";
+import img17 from "../../assets/images/17.webp";
+import img18 from "../../assets/images/18.webp";
+import img19 from "../../assets/images/19.webp";
+import img20 from "../../assets/images/20.webp";
+import img21 from "../../assets/images/21.webp";
+import img22 from "../../assets/images/22.webp";
+import img23 from "../../assets/images/23.webp";
+import img24 from "../../assets/images/24.webp";
+import img25 from "../../assets/images/25.webp";
+import img26 from "../../assets/images/26.webp";
+import img27 from "../../assets/images/27.webp";
+
 const PRODUCTS = [
   {
     id: "aurora-ring",
     name: "Aurora Diamond Ring",
     price: "Rp 12.500.000",
     category: "Ring",
-    images: [
-      "https://images.unsplash.com/photo-1549492423-3d6ccf9f4f7b?q=80&w=1600&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img1, img11, img21],
     short: "Cincin berlian elegan dengan potongan princess cut.",
     specs: {
       metal: "24K Gold",
@@ -23,10 +48,7 @@ const PRODUCTS = [
     name: "Celestia Gold Bracelet",
     price: "Rp 8.900.000",
     category: "Bracelet",
-    images: [
-      "https://images.unsplash.com/photo-1526378722987-8d1c5b52d1c3?q=80&w=1600&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img2, img12],
     short: "Gelang emas premium 22K dengan desain timeless.",
     specs: {
       metal: "22K Gold",
@@ -34,15 +56,14 @@ const PRODUCTS = [
       clasp: "Secure lock",
       warranty: "1 year",
     },
+    ar: "/models/botolbedak.glb",
   },
   {
     id: "imperial-necklace",
     name: "Imperial Sapphire Necklace",
     price: "Rp 18.000.000",
     category: "Necklace",
-    images: [
-      "https://images.unsplash.com/photo-1506619216599-9d16a2a5b2f8?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img3, img13, img23],
     short: "Kalung sapphire biru dengan sentuhan klasik.",
     specs: {
       metal: "18K Gold",
@@ -50,6 +71,7 @@ const PRODUCTS = [
       length: "45 cm",
       warranty: "2 years",
     },
+    ar: "https://modelviewer.dev/shared-assets/models/Lantern.glb",
   },
   // tambahan 17 item contoh (singkat)
   {
@@ -57,180 +79,164 @@ const PRODUCTS = [
     name: "Luna Pearl Earrings",
     price: "Rp 4.200.000",
     category: "Earrings",
-    images: [
-      "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img4, img14],
     short: "Anting mutiara elegan untuk koleksi harian.",
     specs: { metal: "18K Gold", stone: "Pearl", weight: "3 gr" },
+    ar: "https://modelviewer.dev/shared-assets/models/Lantern.glb",
   },
   {
     id: "solitaire-ring",
     name: "Solitaire Classic",
     price: "Rp 7.500.000",
     category: "Ring",
-    images: [
-      "https://images.unsplash.com/photo-1518732714860-b62714ce0c59?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img5, img15],
     short: "Cincin solitaire yang klasik dan mewah.",
     specs: { metal: "24K Gold", stone: "Diamond", weight: "4 gr" },
+    ar: "/models/botolbedak.glb",
   },
   {
     id: "regal-bangle",
     name: "Regal Gold Bangle",
     price: "Rp 6.300.000",
     category: "Bracelet",
-    images: [
-      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img6, img16, img26],
     short: "Bangle solid dengan finishing mirror polish.",
     specs: { metal: "22K Gold", weight: "10 gr" },
+    ar: "https://modelviewer.dev/shared-assets/models/Astronaut.glb",
   },
   {
     id: "opal-pendant",
     name: "Opal Radiance Pendant",
     price: "Rp 9.100.000",
     category: "Necklace",
-    images: [
-      "https://images.unsplash.com/photo-1520975911880-5ab0b7a9e3d7?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img7, img17],
     short: "Liontin opal warna-warni, desain modern.",
     specs: { metal: "18K Gold", stone: "Opal", length: "50 cm" },
+    ar: "https://modelviewer.dev/shared-assets/models/Lantern.glb",
   },
   {
     id: "heritage-set",
     name: "Heritage Wedding Set",
     price: "Rp 42.000.000",
     category: "Wedding",
-    images: [
-      "https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img8, img18],
     short: "Set pernikahan lengkap dengan ukiran tradisional.",
     specs: {
       metal: "24K Gold",
       pieces: "2",
       warranty: "Lifetime authenticity",
     },
+    ar: "/models/botolbedak.glb",
   },
   {
     id: "nova-ring",
     name: "Nova Cocktail Ring",
     price: "Rp 5.600.000",
     category: "Ring",
-    images: [
-      "https://images.unsplash.com/photo-1556228720-9d0b9e9e9d3d?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img9, img19],
     short: "Ring statement untuk acara spesial.",
     specs: { metal: "18K Gold", stone: "Cubic zirconia", weight: "6 gr" },
+    ar: "https://modelviewer.dev/shared-assets/models/Astronaut.glb",
   },
   {
     id: "celine-ear",
     name: "Celine Hoop Earrings",
     price: "Rp 3.200.000",
     category: "Earrings",
-    images: [
-      "https://images.unsplash.com/photo-1540991564-ec6f9f7cf6d4?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img10, img20],
     short: "Hoop kecil dengan sentuhan tekstur modern.",
     specs: { metal: "22K Gold", weight: "2.5 gr" },
+    ar: "https://modelviewer.dev/shared-assets/models/Lantern.glb",
   },
   {
     id: "royal-cuff",
     name: "Royal Cuff",
     price: "Rp 15.000.000",
     category: "Bracelet",
-    images: [
-      "https://images.unsplash.com/photo-1533158641895-373d9f6d0a6b?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img11, img22],
     short: "Cuff mewah dengan ukiran halus.",
     specs: { metal: "24K Gold", weight: "18 gr" },
+    ar: "/models/botolbedak.glb",
   },
   {
     id: "estelle-neck",
     name: "Estelle Chain Necklace",
     price: "Rp 2.800.000",
     category: "Necklace",
-    images: [
-      "https://images.unsplash.com/photo-1585386959984-a4155229f5b0?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img12, img24, img7],
     short: "Rantai sederhana untuk pemakaian sehari-hari.",
     specs: { metal: "18K Gold", length: "45 cm" },
+    ar: "https://modelviewer.dev/shared-assets/models/Astronaut.glb",
   },
   {
     id: "luxe-brooch",
     name: "Luxe Brooch",
     price: "Rp 7.200.000",
     category: "Accessory",
-    images: [
-      "https://images.unsplash.com/photo-1598032895397-e8d45a3d1dd5?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img13, img25],
     short: "Bros vintage yang elegan untuk blazer formal.",
     specs: { metal: "18K Gold", stone: "Pearl" },
+    ar: "https://modelviewer.dev/shared-assets/models/Lantern.glb",
   },
   {
     id: "opal-set",
     name: "Opal Classic Set",
     price: "Rp 26.000.000",
     category: "Set",
-    images: [
-      "https://images.unsplash.com/photo-1533113272474-5f0a3b4a9b5e?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img14, img27, img10],
     short: "Set komplet kalung & anting opal.",
     specs: { metal: "18K Gold", pieces: "2" },
+    ar: "/models/botolbedak.glb",
   },
   {
     id: "eclipse-ring",
     name: "Eclipse Statement Ring",
     price: "Rp 9.900.000",
     category: "Ring",
-    images: [
-      "https://images.unsplash.com/photo-1543932159-af3d1a8aa7d4?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img15, img20],
     short: "Ring berukuran besar dengan desain kontemporer.",
     specs: { metal: "24K Gold", stone: "Onyx" },
+    ar: "https://modelviewer.dev/shared-assets/models/Astronaut.glb",
   },
   {
     id: "aurora-set",
     name: "Aurora Bridal Set",
     price: "Rp 52.000.000",
     category: "Wedding",
-    images: [
-      "https://images.unsplash.com/photo-1549996811-04d2d4f8b7f9?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img16, img8],
     short: "Set bridal eksklusif dengan berlian pilihan.",
     specs: { metal: "24K Gold", pieces: "3", warranty: "Lifetime" },
+    ar: "https://modelviewer.dev/shared-assets/models/Lantern.glb",
   },
   {
     id: "venetian-brace",
     name: "Venetian Chain Bracelet",
     price: "Rp 4.500.000",
     category: "Bracelet",
-    images: [
-      "https://images.unsplash.com/photo-1541542684-8d2d4e0f9b5a?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img17, img1, img5],
     short: "Gelang chain klasik dengan craftsmanship tinggi.",
     specs: { metal: "22K Gold", weight: "5 gr" },
+    ar: "/models/botolbedak.glb",
   },
   {
     id: "serene-ear",
     name: "Serene Drop Earrings",
     price: "Rp 6.700.000",
     category: "Earrings",
-    images: [
-      "https://images.unsplash.com/photo-1520975911880-5ab0b7a9e3d7?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img18, img9],
     short: "Anting menggantung elegan dengan nuansa modern.",
     specs: { metal: "18K Gold", length: "6 cm" },
+    ar: "https://modelviewer.dev/shared-assets/models/Astronaut.glb",
   },
   {
     id: "celestial-pendant",
     name: "Celestial Pendant",
     price: "Rp 3.900.000",
     category: "Necklace",
-    images: [
-      "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=1600&auto=format&fit=crop",
-    ],
+    images: [img26, img27],
     short: "Liontin sederhana dengan aksen emas halus.",
     specs: { metal: "18K Gold", stone: "None" },
+    ar: "https://modelviewer.dev/shared-assets/models/Lantern.glb",
   },
 ];
 

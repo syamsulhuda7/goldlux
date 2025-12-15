@@ -1,6 +1,9 @@
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import HeroCarousel from "../components/ui/HeroCarousel";
+import gold1 from "../assets/images/14.webp";
+import gold2 from "../assets/images/16.webp";
+import gold3 from "../assets/images/20.webp";
 
 export default function Home() {
   const { t } = useTranslation();
@@ -123,7 +126,7 @@ export default function Home() {
 
         {/* PRODUCTS GRID */}
         <div className="relative z-10 max-w-6xl mx-auto px-6 grid sm:grid-cols-2 md:grid-cols-3 gap-10">
-          {Array.from({ length: 6 }).map((_, i) => (
+          {Array.from({ length: 3 }).map((_, i) => (
             <motion.div
               key={i}
               className="relative group rounded-2xl overflow-hidden border border-gold/30 
@@ -140,14 +143,19 @@ export default function Home() {
                   className="absolute inset-0 bg-cover bg-center transform transition-transform duration-700 
             group-hover:scale-110 group-hover:-translate-y-2"
                   style={{
-                    backgroundImage:
-                      "url('https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3')",
+                    backgroundImage: `${
+                      i === 0
+                        ? `url(${gold1}`
+                        : i === 1
+                        ? `url(${gold2}`
+                        : `url(${gold3}`
+                    })`,
                   }}
                 ></div>
 
                 {/* OVERLAY FOR BETTER CONTRAST */}
                 <div
-                  className="absolute inset-0 bg-gradient-to-t 
+                  className="absolute inset-0 bg-linear-to-t 
           from-black/85 via-black/50 to-black/20 pointer-events-none"
                 ></div>
               </div>

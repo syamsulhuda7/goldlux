@@ -34,10 +34,17 @@ export default function Careers() {
 
       {/* WHY JOIN US */}
       <div className="max-w-6xl mx-auto px-6 py-20">
-        <SectionTitle
-          title={t("careers.why_title")}
-          subtitle={t("careers.why_sub")}
-        />
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          className="relative max-w-6xl mx-auto px-6 py-0 text-center"
+        >
+          <SectionTitle
+            title={t("careers.why_title")}
+            subtitle={t("careers.why_sub")}
+          />
+        </motion.div>
 
         <div className="grid md:grid-cols-3 gap-10 mt-12">
           {["1", "2", "3"].map((i) => (

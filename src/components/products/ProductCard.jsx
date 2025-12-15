@@ -26,7 +26,7 @@ export default function ProductCard({
       {/* IMAGE */}
       <div className="relative w-full h-56 md:h-64 overflow-hidden">
         <img
-          src={product.images[1] || product.images[0]}
+          src={product.images[0]}
           alt={product.name}
           className="
             w-full h-full object-cover 
@@ -38,7 +38,7 @@ export default function ProductCard({
 
         {/* LIGHTBOX BUTTON */}
         <button
-          onClick={() => onLightbox(product.images[0])}
+          onClick={() => onLightbox(product)}
           className="
             absolute bottom-4 right-4 
             bg-white/80 dark:bg-black/60 
